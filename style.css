@@ -67,10 +67,11 @@ body {
 }
 
 .profile-image img {
-    width: 200px;   /* previously 150px */
-    height: 200px;  /* previously 150px */
-    border-radius: 50%;
-    object-fit: cover;
+    width: 240px;
+    height: 320px;          /* 3:4 portrait rectangle */
+    border-radius: 8px;     /* slightly rounded corners; use 0 for sharp corners */
+    object-fit: cover;      /* crops to fill the frame without stretching */
+    object-position: center top;  /* keeps the face in frame */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
