@@ -35,7 +35,7 @@ a:hover {
 }
 
 .profile-header {
-    flex: 2;
+    flex: 1;
 }
 
 .profile-header h1 {
@@ -63,13 +63,13 @@ a:hover {
 }
 
 .profile-image {
-    flex: 1;
+    flex: 0 0 auto;
     text-align: center;
 }
 
 .profile-image img {
-    width: 280px;
-    height: 373px;          /* 3:4 portrait rectangle */
+    width: 320px;
+    height: 427px;            /* rectangular 3:4 portrait */
     border-radius: 8px;
     object-fit: cover;
     object-position: center top;
@@ -198,7 +198,7 @@ footer {
 }
 
 /* ---------- Mobile ---------- */
-@media (max-width: 720px) {
+@media (max-width: 760px) {
     body {
         padding: 10px;
     }
@@ -210,8 +210,8 @@ footer {
     }
 
     .profile-image img {
-        width: 200px;
-        height: 266px;
+        width: 220px;
+        height: 293px;
     }
 
     .section {
